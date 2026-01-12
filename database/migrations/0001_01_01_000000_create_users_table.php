@@ -26,7 +26,7 @@ return new class extends Migration
             $table->string('provider')->default('simple');
             $table->string('provider_id')->nullable();
             $table->text('provider_token')->nullable();
-            $table->text('refresh_token');
+            $table->text('refresh_token')->nullable();
             $table->rememberToken();
             $table->timestamps();
         });
